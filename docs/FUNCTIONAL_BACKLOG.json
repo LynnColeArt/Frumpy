@@ -1,0 +1,485 @@
+{
+  "schema": "frumpy.functional-backlog/1",
+  "date": "2026-12-04",
+  "target": "LynnColeArt/Frumpy",
+  "actor": "72de81c570946d5c0f96624e25cb9f02e766bea3b3cbf8070dcb8192839f8430",
+  "baseline": "f9bbe3ab1294ac4a8ecbfbbc5a6372e37fdc9937",
+  "tickets": [
+    {
+      "key": "FR-DOC01",
+      "id": "sha256:5ddb4c1b3d1117b250cfff1c13ffca56c8927c70ce2f26892b9d9a38d26c7039",
+      "published_revision": "sha256:711ba4ca6b3676d497756245e54032e7233feac8a0b5cface591c4648ccd9a03",
+      "title": "Reconcile current API and dtype coverage with merged behavior",
+      "area": "contracts",
+      "prerequisites": [],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-DT01",
+      "id": "sha256:f48b5229bf305826ff2c3d93c9c2e8ed55fcda37752f224852ffb34882a1e170",
+      "published_revision": "sha256:4f2285e0d1b7d8b244cf4290318f4ba499f1fb6bdcb67b7807f5a53f8a09958a",
+      "title": "Specify small signed and unsigned dtype semantics",
+      "area": "dtypes",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-DT02",
+      "id": "sha256:229d8c10d84bb79152889c34fa240ce5f5e75a3d28e2ffc2f6eb00899a2f3f71",
+      "published_revision": "sha256:12448031e7b43e698e1ec734f247b6c065abb7852e25ee724f5aac8e9bb0029d",
+      "title": "Implement int8 and int16 array foundations",
+      "area": "dtypes",
+      "prerequisites": [
+        "FR-DT01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-DT03",
+      "id": "sha256:c48148d2301041cb1d410230e696f311cbf5279ddf1ada86d477f7f88654460c",
+      "published_revision": "sha256:95535ce1b53fa8fd82d6acf47ecf53168cf52f2ff088d39f1c7ac73eef949fbe",
+      "title": "Implement unsigned array foundations",
+      "area": "dtypes",
+      "prerequisites": [
+        "FR-DT02"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-DT04",
+      "id": "sha256:e919d55f690600fc9891d91d5e2d59ecd5f9a43abc75f52fa1922d075a77ab82",
+      "published_revision": "sha256:b0936762f02d243e1ccab51dd265259776dbec91d90638de98d83f318af6dbd9",
+      "title": "Add arithmetic and comparisons for new integer dtypes",
+      "area": "dtypes",
+      "prerequisites": [
+        "FR-DT03"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-DT05",
+      "id": "sha256:20ff3f3ceab084888e73accaa69dea9695a0619ee8587e3317dc323d6a33b145",
+      "published_revision": "sha256:e8059ce05477ca3f67db2dc8616ab4fa126b1f057e2517116fb3a4ca0727e3b8",
+      "title": "Add reductions for new integer dtypes",
+      "area": "dtypes",
+      "prerequisites": [
+        "FR-DT04",
+        "FR-RD01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX01",
+      "id": "sha256:f125edc52866a00b3f4dd7568cd02b7808b3c615e8b0b0d02ad000625711f565",
+      "published_revision": "sha256:17242ed3d155c2f72bb95fc2d757ed72e57882e89f5af506da055cce03d4b7ce",
+      "title": "Finalize complex promotion casting and layout contracts",
+      "area": "complex",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX02",
+      "id": "sha256:a5d311003ccd27e9071d50b7960ea44747a5d36ae43bcc7518e22ca1a3367303",
+      "published_revision": "sha256:281356ed7f88246de7f3fabc7de963dbc1092126b728cbd1c5b8a205e502bcaa",
+      "title": "Implement native complex descriptors constructors views and casts",
+      "area": "complex",
+      "prerequisites": [
+        "FR-CX01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX03",
+      "id": "sha256:803d26bfcc1923b15aa7bcb5444732f2f4b3f98c5ba57df442adb46dfd6ce2b4",
+      "published_revision": "sha256:933f1c1888b53fe6e947aee6738dd64f733d7c5b74f8ea70a469821c88d24381",
+      "title": "Implement native complex arithmetic and conjugation",
+      "area": "complex",
+      "prerequisites": [
+        "FR-CX02"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX04",
+      "id": "sha256:65124997d459a5d6d9524a3e57f9dcc6887708a19ae13167aa2cfee44876ec38",
+      "published_revision": "sha256:fe03748d66ae405ca7a9a1dbe5f9bb12103dde3a65f990379e645c8c9ec6a445",
+      "title": "Implement native complex reductions",
+      "area": "complex",
+      "prerequisites": [
+        "FR-CX03",
+        "FR-RD01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX05",
+      "id": "sha256:5edf2b853707750962bcbc51c9eea3e3ffedb404c3e0ff32226fd0a11d6a1482",
+      "published_revision": "sha256:6a9a2824e2ef5b29fdb90047ead6516ff133464fc1dfb4e4f70ec59bcffbcac8",
+      "title": "Expose supported complex operations through C and Python",
+      "area": "complex",
+      "prerequisites": [
+        "FR-CX04"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CX06",
+      "id": "sha256:ed4119b15583b2f1cf745ba92263457b21b764fdeffcaf1200765a5951f33c9f",
+      "published_revision": "sha256:eee124be610b8d98eb9de20d04af94eabcc7beeccb65d335e8d3d5b458f5b232",
+      "title": "Add complex matrix products and square solve",
+      "area": "complex",
+      "prerequisites": [
+        "FR-CX05"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-AR01",
+      "id": "sha256:f5f3675e99a9dd5787beb096181804a23b9941f327102e4b61f2173a25b31160",
+      "published_revision": "sha256:4255b4c3de2ff8ba2e5a906020a1ee391d38ba4f94535a9a3b8aa804843095ea",
+      "title": "Add integer negative and absolute unary operations",
+      "area": "arithmetic",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-AR02",
+      "id": "sha256:b47e7b8abb93ed83c27c41788fa7f316e7268442b176640584095b8b21cf24a4",
+      "published_revision": "sha256:17ab97acd90fc05438a34b200785f02722ea2088ff50d4559b658414842c1c4e",
+      "title": "Expand floating elementary functions",
+      "area": "arithmetic",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-AR03",
+      "id": "sha256:e81f0346616de40618a5dfebf103ca565ca73b8dde8e62bbdfab279845e2c7cd",
+      "published_revision": "sha256:218be44459c06d5faf8ef1f39a17fa5450b198ee89c52aca5665c757b7182521",
+      "title": "Add floating power remainder and floor division",
+      "area": "arithmetic",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CR01",
+      "id": "sha256:020d7fcb9bd48c3d6c860657097c9efffdc0eecc9cb353c4466a5d282e08d7ef",
+      "published_revision": "sha256:82d3a0a40d36aaef9d03dadd3f0104192272e284d733481b96b0f969942430d2",
+      "title": "Extend arange and linspace dtype coverage",
+      "area": "constructors",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-CR02",
+      "id": "sha256:f887ae85324a9806eab464b727a718055f50ae3ffee9e68fd02bdf69ee166b4f",
+      "published_revision": "sha256:dc80ff4c85b0d8c9e20ee42b265fc52d4d9ebed671cfd75d92101e983149c69c",
+      "title": "Add eye identity and diagonal extraction/construction",
+      "area": "constructors",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-RD01",
+      "id": "sha256:52e8ca8ffbd615b3d0a2f654c1f7a330557aef8202c4c4f87a4127f654eef7f7",
+      "published_revision": "sha256:a94d1fcf152a9b2e52083b7ce60b90a40e3c77ce29ad78e047235b1f8568d692",
+      "title": "Support tuple-axis reductions",
+      "area": "reductions",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-RD02",
+      "id": "sha256:70d64c4f11f1d8cd982a6adedda9d02e43f12e5b50cc72ab6eb4d5b9806ed6cf",
+      "published_revision": "sha256:693790b574dad260982304ec57eaec062c47965c0c5f21e7705bd763660bd19c",
+      "title": "Add reduction where and initial options",
+      "area": "reductions",
+      "prerequisites": [
+        "FR-RD01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IX01",
+      "id": "sha256:d8b41008059cb66f7689bc1e0022bec67d6fb77ac6e2f0656f38cea37695e93d",
+      "published_revision": "sha256:87e671eb2fc122b783582d36114eeada99c4b77666109b7fb5366807dba7e607",
+      "title": "Specify advanced indexing and repeated-index assignment",
+      "area": "indexing",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IX02",
+      "id": "sha256:acd1f2a23b38dff63c3e58fc30e748ddf39bc0cb8c68572c89f2e9e00552b633",
+      "published_revision": "sha256:22b8df3c16d4d38841d925234434e14f7a4b6f6d394d07e555528a60512595ef",
+      "title": "Implement broadcast integer-array gathering",
+      "area": "indexing",
+      "prerequisites": [
+        "FR-IX01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IX03",
+      "id": "sha256:967681d02e7fb7644c641674b6757b3c0d15ccc06fc27fd1e7c5e4d49c0b721b",
+      "published_revision": "sha256:15a77accbeda7efb0e9a15d0ac624027fd9012f826458a880942a18635464ed4",
+      "title": "Implement advanced indexed assignment",
+      "area": "indexing",
+      "prerequisites": [
+        "FR-IX02",
+        "FR-IX05"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IX04",
+      "id": "sha256:0b49e4d6f81a27a000e66880da51caf6dfd0b2b92ed08b416f4f319b64435e3a",
+      "published_revision": "sha256:92998e2cacc6e073b2c6a32cd02c0af8884e991e85df63a98de6861f88956b63",
+      "title": "Implement leading-dimension boolean masks",
+      "area": "indexing",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IX05",
+      "id": "sha256:cf5500c663fe336baef4b3c6149d2b392b4cfc01812c98b55c149e4b4a061a55",
+      "published_revision": "sha256:932cd7ad4202c7d244eb9cd87ee1652823107abf7339ba8e92a5ebbd59f69651",
+      "title": "Support explicit assignment casting rules",
+      "area": "indexing",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-LA01",
+      "id": "sha256:1d8a3ee516d7aef68ad14f0c2bd1983ff9860cbdbc0b8b59b64449d3ab791cdd",
+      "published_revision": "sha256:de9485bc11a738cc42a6925b64bbc6d03dace55e34bdf9e77c4071ffee78be51",
+      "title": "Add real Cholesky factorization",
+      "area": "linalg",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-LA02",
+      "id": "sha256:f562446c947e16ee4e25cf0db32f5ba8118c1bd4bad21f41427ae1f0255e2aa2",
+      "published_revision": "sha256:0dd1710ec842a8af733de85c8fbbae4c5934536b41f006e0e05c7248add5b2a3",
+      "title": "Add real QR factorization",
+      "area": "linalg",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-LA03",
+      "id": "sha256:5c33f0f68aa0c4178dc6e5a5eeb3e7b2ed9b18f1c39dc7270156be0f16853739",
+      "published_revision": "sha256:5e2f7d0e6e85eed092791c2120338aeaa289f93afaca0029d671d39a6d7e7394",
+      "title": "Add real singular value decomposition",
+      "area": "linalg",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-LA04",
+      "id": "sha256:d9f8220c6cb64f7eb2fdb29211f19ef01a9303d82e782478e85c1edf160f69ac",
+      "published_revision": "sha256:6f8970400719b8c72ee705a3d5a861d0e2aadf4bff6a645aaffcb712da04638b",
+      "title": "Add real symmetric eigen decomposition",
+      "area": "linalg",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-LA05",
+      "id": "sha256:fedbabaaae0c615fb35448b48e083a878a6f0c53e709ac6acbd8ed1c24296fa8",
+      "published_revision": "sha256:fb749b58dbabc37f995b5e79b8da6843a3324622ddf08d4ffabd94ff521022b6",
+      "title": "Expand real vector and matrix norm orders",
+      "area": "linalg",
+      "prerequisites": [
+        "FR-LA03"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-RN01",
+      "id": "sha256:2561be04ec684d05516cc43a937cf7f52e716e7042500b46419b9c6408285a99",
+      "published_revision": "sha256:49824593178800b98c84990da0a2fccdaeb6fc2d263ff48e57429ca175521a80",
+      "title": "Add bounded integer and additional real distributions",
+      "area": "random",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-RN02",
+      "id": "sha256:c4533e416e14a77efc631b1a75d1b09a68b46640eebdd8a8bf2b817139eacbe5",
+      "published_revision": "sha256:0099fc33c11c8f2e8ec86c781a556a041d41b795443b5cb921f2b6cdf19c3751",
+      "title": "Version portable generator state import and export",
+      "area": "random",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-FT01",
+      "id": "sha256:96bb3612188a8255fb5349985422b5c56ee3ebf6cd12f6d63976a852a3b28179",
+      "published_revision": "sha256:ca9cb823a641833374b1f5ec2d306e3d586c1b7dbc04a2a7aad8bb6e3a8d4e95",
+      "title": "Specify FFT backend and first transform contract",
+      "area": "fft",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-FT02",
+      "id": "sha256:1cf660088d2c91cc297d723f374d6f91f96c041deb2ffa25752bc25d85b380ed",
+      "published_revision": "sha256:7e32a03d28319274e69b520ea8f086cc234a0dd3f19e1de10c373b62bee4262e",
+      "title": "Implement first complex FFT and inverse slice",
+      "area": "fft",
+      "prerequisites": [
+        "FR-FT01",
+        "FR-CX05"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IO01",
+      "id": "sha256:1234c8caf503f34f5eb0ed9827e3186291712eed0d6b4b34c4ed3167ae6e03cb",
+      "published_revision": "sha256:cc50eb7d223ac6ba02e9c1a79c3ea8f7c5719d6f1cebbab3adf32d93f8a52684",
+      "title": "Add safe numeric NPY save and load",
+      "area": "io",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IO02",
+      "id": "sha256:446dcd5bfcf67f96fd992cf12e4ab75e9a1cfd69178b77782eee4607e101ee60",
+      "published_revision": "sha256:84d27a39600b592077ab185a109aa23873b3b40161bb0debee1a0202515c7556",
+      "title": "Add bounded numeric text save and load",
+      "area": "io",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-IN01",
+      "id": "sha256:dfb6888c853cba74de344eda1e16b3aa2821386dd0900b961e4e8f9cc8860d4d",
+      "published_revision": "sha256:2aa871bf0b9ef32849a63e2d463b25e97fc04b870f974c8768624926a7030854",
+      "title": "Add explicit zero-copy NumPy buffer interchange",
+      "area": "interop",
+      "prerequisites": [
+        "FR-EX02"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-PK01",
+      "id": "sha256:98cd3b0188f603c6010b46d651f913dcdddf35995574fcfad39c7276de01db18",
+      "published_revision": "sha256:e9fa437b7582835294004976df4bb0452d9405f72404d2112b976ced44481e56",
+      "title": "Build and qualify Linux binary wheels",
+      "area": "packaging",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "held"
+    },
+    {
+      "key": "FR-PK02",
+      "id": "sha256:960e66e38b042c725d1094cc4dd8d61f5bd90660728d36dd97a0ba19071547a6",
+      "published_revision": "sha256:36ef5a63e4ea53b77f9108577789bbe0df6e579c23a3400d5d94a821e3d23a43",
+      "title": "Qualify macOS source and wheel packaging",
+      "area": "packaging",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "held"
+    },
+    {
+      "key": "FR-EX01",
+      "id": "sha256:3d6e66319841c4c918f60262f92e7e8a4b006c9e484481b382d30cdafabb2b4f",
+      "published_revision": "sha256:7a2dd880e61bbf03adb8d51783fe75fc3a38032e1b5aade07448ee7758eb48d0",
+      "title": "Specify CPU execution and future device boundaries",
+      "area": "execution",
+      "prerequisites": [
+        "FR-DOC01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-EX02",
+      "id": "sha256:7845f321210349342dede266e4e633f97468207f834bfe464c0c1669f93cd998",
+      "published_revision": "sha256:0ee404b8566c00ee5dc452df47265da943fb909f522ab5afb6c225002f34ac72",
+      "title": "Make concurrent independent CPU calls safe",
+      "area": "execution",
+      "prerequisites": [
+        "FR-EX01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-EX03",
+      "id": "sha256:845be2796b4d8c589302a8e1939f366d7a2a641d8c4d41778e0e1d8a551fce47",
+      "published_revision": "sha256:edfb4999cb0e17aa1f842205b74ad52f136238448efd234b7db190baeb451ab5",
+      "title": "Parallelize eligible CPU elementwise kernels with OpenMP",
+      "area": "execution",
+      "prerequisites": [
+        "FR-EX02"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-EX04",
+      "id": "sha256:9cb401bbbffee67519bd59a871fa248adf7f3c2b3c7b73de0371c5b71e754fef",
+      "published_revision": "sha256:14e59cfe507869399bbc414a05537435ae683b70c63e69753c9fe233be44d9bd",
+      "title": "Parallelize reductions under an explicit reproducibility policy",
+      "area": "execution",
+      "prerequisites": [
+        "FR-EX03",
+        "FR-RD01"
+      ],
+      "admission": "enabled"
+    },
+    {
+      "key": "FR-GPU01",
+      "id": "sha256:c77470db15873a742502a1e822e5d6ef6cfe2b9fdd5edc0781b68bfebbf382e2",
+      "published_revision": "sha256:60a63bd81146705a1aa9591b687b2b28e478591e35081c84284127ada794cf83",
+      "title": "Design a bounded device-resident GPU feasibility slice",
+      "area": "gpu",
+      "prerequisites": [
+        "FR-EX01"
+      ],
+      "admission": "held"
+    }
+  ]
+}
